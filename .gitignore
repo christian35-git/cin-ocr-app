@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Données
+*.db
+data/
+backend/data/
+
+# Node / frontend
+node_modules/
+dist/
+.env
+
+# IDE
+.vscode/
+.idea/

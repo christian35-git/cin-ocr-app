@@ -1,0 +1,25 @@
+# API
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+
+# Authentification
+python-jose[cryptography]>=3.3
+bcrypt>=4.1
+python-dotenv>=1.0
+
+# Vision & OCR
+opencv-python>=4.9
+Pillow>=10.2
+numpy>=1.26
+paddleocr>=3.0
+paddlepaddle>=3.0
+
+# Données & export
+pandas>=2.2
+reportlab>=4.1
+openpyxl>=3.1
+
+# Tests
+pytest>=8.0
+pytest-cov>=4.1
